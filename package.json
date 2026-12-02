@@ -1,0 +1,24 @@
+{
+  "name": "operateurs-agrees",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portail d'information indépendant sur les opérateurs de jeux d'argent agréés par l'ANJ en France",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "preview": "node server.mjs",
+    "start": "node server.mjs"
+  },
+  "keywords": [
+    "anj",
+    "paris-sportifs",
+    "paris-hippiques",
+    "turf",
+    "poker",
+    "jeux-en-ligne",
+    "france",
+    "jeu-responsable"
+  ],
+  "author": "Davud",
+  "license": "UNLICENSED"
+}

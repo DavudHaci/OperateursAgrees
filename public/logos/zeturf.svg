@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 56" role="img" aria-label="ZEturf">
+  <rect width="180" height="56" rx="12" fill="#18181b"/>
+  <rect x="1.5" y="1.5" width="177" height="53" rx="10.5" fill="none" stroke="#22c55e" stroke-opacity="0.5" stroke-width="1.5"/>
+  <text x="60" y="29" text-anchor="middle" dominant-baseline="central" fill="#f97316" font-family="Outfit, system-ui, sans-serif" font-weight="900" font-size="28" letter-spacing="-0.03em">ZE</text>
+  <text x="115" y="29" text-anchor="middle" dominant-baseline="central" fill="#22c55e" font-family="Outfit, system-ui, sans-serif" font-weight="800" font-size="26" letter-spacing="-0.02em">turf</text>
+</svg>
