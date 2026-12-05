@@ -12,14 +12,14 @@ const pending = { href: "" };
 document.addEventListener("click", (event) => {
   const link = event.target.closest("a[data-outbound]");
   if (!link || !dialog) return;
-  if (localStorage.getItem("lc-fr-age") === "18") return;
+  if (localStorage.getItem("oa-age") === "18") return;
   event.preventDefault();
   pending.href = link.href;
   dialog.showModal();
 });
 
 document.getElementById("age-accept")?.addEventListener("click", () => {
-  localStorage.setItem("lc-fr-age", "18");
+  localStorage.setItem("oa-age", "18");
   if (pending.href) {
     window.open(pending.href, "_blank", "noopener,noreferrer");
   }
@@ -44,7 +44,7 @@ function syncMobileBrands() {
   });
   const sheet = document.getElementById("mobile-sheet");
   if (!sheet) return;
-  const dismissed = sessionStorage.getItem("lc-fr-mobile-sheet") === "1";
+  const dismissed = sessionStorage.getItem("oa-sheet") === "1";
   if (mobile && !dismissed) {
     sheet.hidden = false;
   } else {
@@ -55,7 +55,7 @@ function syncMobileBrands() {
 mobileQuery.addEventListener("change", syncMobileBrands);
 
 document.getElementById("mobile-sheet-close")?.addEventListener("click", () => {
-  sessionStorage.setItem("lc-fr-mobile-sheet", "1");
+  sessionStorage.setItem("oa-sheet", "1");
   const sheet = document.getElementById("mobile-sheet");
   if (sheet) sheet.hidden = true;
 });

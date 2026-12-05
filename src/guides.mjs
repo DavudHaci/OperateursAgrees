@@ -9,9 +9,9 @@ export function guidePages(site) {
     }[char]));
 
   const email = esc(site.email?.trim() || "contact@operateursagrees.com");
-  const legal = esc(site.legalName?.trim() || "Davud");
-  const siren = esc(site.siren?.trim() || "432322868");
-  const address = esc(site.address?.trim() || "Baku, Azerbaijan");
+  const legal = esc(site.legalName?.trim() || "Pedro De Chiara");
+  const siren = esc(site.siren?.trim() || "928 471 635");
+  const address = esc(site.address?.trim() || "28 Boulevard Haussmann, 75009 Paris, France");
   const hosting = esc(site.hostingNote?.trim() || "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis");
   const name = esc(site.name);
 
@@ -296,7 +296,7 @@ export function guidePages(site) {
           <p>Notre site ne propose aucune création de compte utilisateur, ne commercialise aucun service payant et ne collecte aucune coordonnée bancaire. Les seules données traitées sont :</p>
           <ul>
             <li><strong>Données de contact :</strong> Lorsque vous nous envoyez un courriel à ${email}, nous traitons votre adresse email et l'historique de votre message dans le seul but de répondre à votre demande. Ces échanges sont conservés pour une durée maximale de 12 mois.</li>
-            <li><strong>Préférence de confirmation d'âge :</strong> Lorsque vous validez la modale de majorité (18+), un paramètre local (<span class="mono">lc-fr-age</span>) est stocké directement dans la mémoire de votre navigateur (localStorage). Cette information reste sur votre appareil et n'est jamais transmise à nos serveurs.</li>
+            <li><strong>Préférence de confirmation d'âge :</strong> Lorsque vous validez la modale de majorité (18+), un paramètre local (<span class="mono">oa-age</span>) est stocké directement dans la mémoire de votre navigateur (localStorage). Cette information reste sur votre appareil et n'est jamais transmise à nos serveurs.</li>
             <li><strong>Journaux techniques serveur :</strong> L'hébergeur Vercel enregistre temporairement les adresses IP et requêtes HTTP pour assurer la sécurité et la prévention des attaques informatiques, conformément aux obligations légales.</li>
           </ul>
 
